@@ -1,0 +1,99 @@
+<header class="topbar">
+  <div class="nav-wrap">
+    <a routerLink="/" class="brand"><span class="brand-mark">&lt;/&gt;</span><span>علّمني أبرمج</span></a>
+    <nav aria-label="التنقل الرئيسي">
+      <a routerLink="/" [routerLinkActiveOptions]="{exact:true}" routerLinkActive="active">الرئيسية</a>
+      <a routerLink="/courses" routerLinkActive="active">المسارات</a>
+      <a routerLink="/reference" routerLinkActive="active">المرجع</a>
+      <a routerLink="/practice" routerLinkActive="active">المحرر</a>
+      <a routerLink="/exams" routerLinkActive="active">الاختبارات</a>
+      <button class="nav-chat" type="button" (click)="openChat()">Bootchat ✦</button>
+      <a class="nav-cta" routerLink="/courses">ابدأ الآن <span>↖</span></a>
+    </nav>
+  </div>
+</header>
+
+@if (dbMessage) { <div class="system-notice" role="status">{{dbMessage}}</div> }
+
+@if (view==='home') {
+  <main>
+    <section class="hero">
+      <div class="hero-photo"></div><div class="hero-shade"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">✦ طريقك العملي إلى عالم البرمجة</span>
+          <h1>فكرتك الأولى<br><em>تبدأ بسطر كود</em></h1>
+          <p>اتعلم البرمجة بالعربي من خلال مسارات مرتبة، أمثلة عملية، وامتحانات تعرفك على مستواك خطوة بخطوة.</p>
+          <div class="hero-actions"><a class="button primary" routerLink="/courses">اكتشف المسارات <span>←</span></a><a class="button ghost" routerLink="/exams">اختبر معلوماتك</a></div>
+          <div class="social-proof"><span class="avatar-stack"><i>م</i><i>ن</i><i>ع</i></span><span><b>آلاف المتعلمين</b><small>بيبدأوا رحلتهم كل يوم</small></span></div>
+        </div>
+        <div class="hero-visual" dir="ltr"><div class="editor"><div class="editor-top"><span class="dots"><i></i><i></i><i></i></span><span>first-project.js</span></div><pre><b>const</b> dream = <mark>"مطور المستقبل"</mark>;
+<b>function</b> <strong>startLearning</strong>() {{ '{' }}
+  <b>return</b> dream + <mark>" يبدأ الآن 🚀"</mark>;
+{{ '}' }}
+
+<small>// مستعد تكتب أول سطر؟</small></pre><div class="terminal-ok">✓ تمت تهيئة بيئة التعلم</div></div><div class="float-card"><span>🎯</span><div><b>تعلّم بالممارسة</b><small>خطوة صغيرة كل يوم</small></div></div></div>
+      </div>
+    </section>
+    <section class="stats-row">@for (stat of stats; track stat.label) {<article><b>{{stat.value}}</b><span>{{stat.label}}</span></article>}</section>
+    <section class="section"><div class="section-heading"><span class="kicker">تعلّم بطريقتك</span><h2>كل اللي تحتاجه عشان تتقدم</h2></div><div class="feature-grid">@for(feature of features;track feature.title){<article class="feature-card"><span class="feature-icon">{{feature.icon}}</span><h3>{{feature.title}}</h3><p>{{feature.text}}</p></article>}</div></section>
+    <section class="section paths-section"><div class="section-heading split"><div><span class="kicker">ابدأ من هنا</span><h2>مسارات يختارها المتعلمون</h2></div><a class="text-link" routerLink="/courses">عرض كل {{courses.length||18}} مسار ←</a></div><div class="mini-grid">@for(item of courses.slice(0,6);track item.slug){<a [routerLink]="['/courses',item.slug]" class="mini-course"><span>{{item.icon}}</span><b>{{item.name}}</b><small>{{item.level}}</small></a>}</div></section>
+    <section class="section platform-tools"><div class="section-heading"><span class="kicker">أدواتك في مكان واحد</span><h2>اتعلم، جرّب، واسأل</h2></div><div class="tool-grid"><a routerLink="/reference" class="tool-card"><span>📖</span><div><b>مكتبة المرجع</b><small>صفحات سريعة للمفاهيم والأمثلة في كل لغة</small></div><i>←</i></a><a routerLink="/practice" class="tool-card"><span>🧪</span><div><b>التدريبات والمحرر</b><small>عدّل الأمثلة وشاهد معاينة HTML وCSS وJavaScript</small></div><i>←</i></a><button type="button" class="tool-card" (click)="openChat()"><span>🤖</span><div><b>Bootchat</b><small>اسأل عن لغة أو مفهوم وخذ جوابًا مع مصادر من المكتبة</small></div><i>←</i></button></div></section>
+    <section class="section final-cta"><div><h2>جاهز تبدأ؟</h2><p>اختار أول مسار وخلي أول إنجاز برمجي ليك النهارده.</p></div><a routerLink="/courses" class="button primary">ابدأ مجانًا <span>←</span></a></section>
+  </main>
+}
+
+@if (view==='catalog') {
+  <main class="page-shell"><div class="page-title"><div><span class="kicker">مكتبة التعلم</span><h1>اختار طريقك في البرمجة</h1><p>مسارات عملية من أول سطر كود لحد مشروع تفتخر بيه.</p></div><span class="count-pill">{{courses.length}} مسار تعليمي</span></div>
+    <div class="catalog-tools"><label class="search-box"><span>⌕</span><input [(ngModel)]="query" placeholder="ابحث عن لغة أو مجال..." aria-label="ابحث عن لغة أو مجال"></label><div class="chips">@for(item of categories;track item){<button [class.selected]="category===item" (click)="category=item">{{item}}</button>}</div></div>
+    <div class="course-grid">@for(item of filteredCourses;track item.slug){<a [routerLink]="['/courses',item.slug]" class="course-card"><div class="course-top"><span class="course-icon">{{item.icon}}</span><span class="level-tag">{{item.level}}</span></div><span class="category-label">{{item.category}}</span><h2>{{item.name}}</h2><p>{{item.desc}}</p><div class="course-meta"><span>{{item.lessons}} دروس</span><span>{{item.questions}} سؤال اختبار</span><span class="rating">★ {{item.rating}}</span></div><span class="course-link">ابدأ التعلم ←</span></a>}</div>
+    @if(filteredCourses.length===0&&!dbMessage){<p class="empty-state">مفيش نتائج مطابقة. جرّب كلمة تانية.</p>}
+  </main>
+}
+
+@if(view==='exam-list'){
+  <main class="page-shell"><div class="page-title"><div><span class="kicker">تدريب وتقييم</span><h1>اختبر معلوماتك</h1><p>اختار لغة البرمجة وابدأ اختبارك القصير.</p></div><span class="count-pill">{{courses.length}} اختبار متاح</span></div><div class="course-grid">@for(item of courses;track item.slug){<button class="course-card exam-choice" (click)="startExam(item.slug)"><span class="course-icon">{{item.icon}}</span><span class="category-label">{{item.category}}</span><h2>اختبار {{item.name}}</h2><p>{{item.desc}}</p><div class="course-meta"><span>{{item.questions}} سؤال</span><span>{{item.level}}</span></div><span class="course-link">ابدأ الاختبار ←</span></button>}</div></main>
+}
+
+@if(view==='reference'){
+ <main class="page-shell"><div class="page-title"><div><span class="kicker">مرجع البرمجة بالعربي</span><h1>المكتبة التقنية</h1><p>دور على مفهوم، صيغة، أو مثال عملي في أي مسار.</p></div><span class="count-pill">{{references.length}} صفحة مرجعية</span></div>
+  <div class="catalog-tools"><label class="search-box"><span>⌕</span><input [(ngModel)]="referenceQuery" placeholder="ابحث في الشروحات والأمثلة..." aria-label="ابحث في المكتبة"></label><div class="chips"><button [class.selected]="referenceLanguage==='الكل'" (click)="referenceLanguage='الكل'">الكل</button>@for(item of courses;track item.slug){<button [class.selected]="referenceLanguage===item.slug" (click)="referenceLanguage=item.slug">{{item.icon}} {{item.name}}</button>}</div></div>
+  @if(loading){<p class="loading">بنحمّل صفحات المرجع...</p>}@else{<div class="reference-grid">@for(item of filteredReferences;track item.slug){<a [routerLink]="['/reference',item.slug]" class="reference-card"><span class="ref-language">{{item.language}} {{item.languageName}} · {{item.section}}</span><h2>{{item.title}}</h2><p>{{item.summary}}</p><span class="course-link">افتح الصفحة ←</span></a>}</div>@if(filteredReferences.length===0){<p class="empty-state">مفيش نتائج مطابقة. جرّب كلمة تانية.</p>}}</main>
+}
+
+@if(view==='article'){
+ <main class="page-shell article-shell">@if(loading){<p class="loading">بنحمّل صفحة المرجع...</p>}@else if(article){<a routerLink="/reference" class="back-link">→ مكتبة المرجع</a><article class="article-page"><header><span class="kicker">{{article.language}} {{article.languageName}} · {{article.section}}</span><h1>{{article.title}}</h1><p>{{article.summary}}</p></header>@if(article.example){<section><h2>مثال عملي</h2><pre class="code-block" dir="ltr"><code>{{article.example}}</code></pre><a [routerLink]="['/courses',article.courseSlug]" class="button primary">افتح المسار الكامل ←</a><a routerLink="/practice" class="button ghost">جرّب في المحرر</a></section>}</article>}@else{<section class="load-error"><p>{{pageError||'صفحة المرجع غير متاحة.'}}</p><button class="button primary" (click)="loadArticleFromRoute()">حاول مرة تانية</button></section>}</main>
+}
+
+@if(view==='practice'){
+ <main class="page-shell practice-page"><div class="page-title"><div><span class="kicker">التدريب العملي</span><h1>المحرر والتجارب</h1><p>اختار مثالًا من قاعدة المعرفة، عدّل الكود، وشاهد النتيجة في بيئة معزولة.</p></div><span class="count-pill">{{challenges.length}} تدريب</span></div>
+  @if(loading){<p class="loading">بنحمّل التدريبات...</p>}@else if(pageError){<section class="load-error"><p>{{pageError}}</p><button class="button primary" (click)="reloadPractice()">حاول مرة تانية</button></section>}@else if(selectedChallenge){<div class="practice-top"><label>اختار التدريب<select name="challenge" [ngModel]="selectedChallenge.slug" (ngModelChange)="selectChallenge($event)">@for(item of challenges;track item.slug){<option [value]="item.slug">{{item.language}} {{item.languageName}} · {{item.title}}</option>}</select></label><span class="level-tag">{{selectedChallenge.difficulty}}</span></div><div class="practice-task"><span class="kicker">{{selectedChallenge.languageName}}</span><h2>{{selectedChallenge.title}}</h2><p>{{selectedChallenge.instructions}}</p><details><summary>تلميح</summary><p>{{selectedChallenge.hint}}</p></details></div><div class="playground-layout"><section class="editor-panel"><div class="editor-bar"><span class="dots"><i></i><i></i><i></i></span><span>{{selectedChallenge.languageName}} · example</span><button class="button primary run-button" (click)="runCode()">▶ شغّل المعاينة</button></div><textarea aria-label="محرر الكود" name="editorCode" [(ngModel)]="editorCode" spellcheck="false" dir="ltr"></textarea></section><section class="preview-panel"><div class="preview-header"><b>النتيجة</b><span>بيئة معزولة</span></div><iframe title="معاينة الكود" sandbox="allow-scripts" [srcdoc]="previewDocument"></iframe></section></div><p class="editor-note">المعاينة المباشرة متاحة لـ HTML وCSS وJavaScript. بقية اللغات تعرض الكود كمثال مرجعي آمن داخل المتصفح.</p>}</main>
+}
+
+@if(view==='course'){
+  <main class="page-shell">@if(loading){<p class="loading">بنجهز المسار...</p>}@else if(course){<a routerLink="/courses" class="back-link">→ كل المسارات</a><section class="course-intro"><span class="course-icon large">{{course.icon}}</span><div><span class="kicker">{{course.category}} · {{course.level}}</span><h1>مسار {{course.name}}</h1><p>{{course.desc}}</p><div class="intro-meta"><span>◷ {{course.hours}} ساعة تعلم</span><span>✦ {{course.rating}} تقييم</span><span>👨‍🏫 {{course.instructor}}</span></div></div></section>
+  <form class="enroll-panel" (ngSubmit)="enroll()"><div class="enroll-copy"><b>{{isEnrolled?'أهلًا بيك في المسار 👋':'سجّل مجانًا وابدأ التعلّم'}}</b><small>{{isEnrolled?'اتعلم على راحتك، وتابع دروسك خطوة بخطوة.':'احفظ تقدمك ونتائج اختباراتك في حسابك.'}}</small></div>@if(!isEnrolled){<label><span>الاسم</span><input name="learnerName" [(ngModel)]="learnerName" required minlength="2" placeholder="اسمك"></label><label><span>البريد الإلكتروني</span><input name="learnerEmail" [(ngModel)]="learnerEmail" type="email" required placeholder="name@example.com"></label><button class="button primary" type="submit">سجّل مجانًا</button>}@else{<span class="joined-badge">✓ مسجل في المسار</span>}@if(enrollmentMessage){<p class="form-message" role="status">{{enrollmentMessage}}</p>}</form>
+  <div class="learning-layout"><aside class="lesson-list"><div class="lesson-list-title"><b>محتوى المسار</b><small>{{course.lessons.length}} دروس</small></div>@for(item of course.lessons;track item.position;let i=$index){<button [class.current]="lessonIndex===i" (click)="lessonIndex=i"><span>{{i+1}}</span>{{item.title}}</button>}<button class="exam-link" (click)="startExam(course!.slug)">📝 ابدأ اختبار {{course.name}}</button></aside><article class="lesson-content">@if(lesson){<span class="kicker">الدرس {{lessonIndex+1}} من {{course.lessons.length}}</span><h2>{{lesson.title}}</h2><p>{{lesson.body}}</p><h3>⌨️ جرّب المثال</h3><pre class="code-block" dir="ltr"><code>{{lesson.code}}</code></pre><div class="lesson-actions"><button class="button ghost" [disabled]="lessonIndex===0" (click)="lessonIndex=lessonIndex-1">الدرس السابق</button>@if(lessonIndex<course.lessons.length-1){<button class="button primary" (click)="lessonIndex=lessonIndex+1">الدرس التالي ←</button>}@else{<button class="button primary" (click)="startExam(course!.slug)">ادخل الاختبار ←</button>}</div>}</article></div>
+  }@else{<section class="load-error" role="alert"><span>⚠️</span><p>{{pageError||'المسار غير متاح حاليًا.'}}</p><button class="button primary" (click)="retryCourse()">حاول مرة تانية</button></section>}</main>
+}
+
+@if(view==='exam'){
+ <main class="page-shell exam-shell">
+  @if(loading){<p class="loading">بنجهز الاختبار...</p>}
+  @if(course){
+   <a [routerLink]="['/courses',course.slug]" class="back-link">→ ارجع للمسار</a><span class="kicker">تحدّى نفسك</span><h1>{{course.icon}} اختبار {{course.name}}</h1><p class="exam-lead">اختار الإجابة المناسبة لكل سؤال. نتيجتك بتتحسب وتحفظ على حسابك.</p>
+   @if(examResult){<section class="result-card"><span>🎉</span><b>{{examResult.score}} <small>/ {{examResult.total}}</small></b><p>{{examResult.score===examResult.total?'ممتاز! إجابات كلها صح 👏':examResult.score>=examResult.total/2?'شغل حلو! كمّل تدريبك 💪':'راجع الدروس وجرب تاني 📚'}}</p><button class="button primary" (click)="resetExam()">أعد الاختبار</button><a [routerLink]="['/courses',course.slug]" class="button ghost">راجع الدروس</a></section>}
+   @if(!examResult){<div class="question-list">@for(q of course.questions;track q.position;let qi=$index){<article class="question-card"><b><span>{{qi+1}}</span>{{q.prompt}}</b><div class="answers-grid">@for(option of q.options;track $index;let oi=$index){<button [class.selected]="answers[qi]===oi" (click)="answers[qi]=oi">{{option}}</button>}</div></article>}</div><button class="button primary submit-exam" [disabled]="!allAnswered||submitting" (click)="submitExam()">{{submitting?'بيتم حفظ النتيجة...':'سلّم الاختبار'}}</button>@if(saveMessage){<p class="form-message center" role="status">{{saveMessage}}</p>}}
+  }
+  @if(!loading&&!course){<section class="load-error" role="alert"><span>⚠️</span><p>{{pageError||'الاختبار غير متاح حاليًا.'}}</p><button class="button primary" (click)="retryCourse()">حاول مرة تانية</button></section>}
+ </main>
+}
+
+<footer class="footer"><a routerLink="/" class="brand"><span class="brand-mark">&lt;/&gt;</span> علّمني أبرمج</a><span>© 2026 علّمني أبرمج · تعلّم البرمجة بالعربي</span><a routerLink="/courses">اكتشف المسارات ←</a></footer>
+<router-outlet />
+
+<button class="chat-launch" type="button" (click)="openChat()" [attr.aria-expanded]="chatOpen">💬 <span>Bootchat</span></button>
+@if(chatOpen){<section class="chat-panel" aria-label="مساعد البرمجة"><header class="chat-head"><span class="bot-face">🤖</span><div><b>Bootchat</b><small>مساعد التعلّم من مكتبة علّمني</small></div><button type="button" aria-label="إغلاق" (click)="openChat()">×</button></header>
+ <div class="chat-messages">@if(chatTurns.length===0){<div class="chat-welcome"><b>أهلاً! أنا Bootchat 👋</b><p>اسألني عن لغة أو مفهوم برمجي، وهجيبلك شرحًا وأمثلة من مكتبة المنصة.</p><div class="quick-prompts"><button type="button" (click)="askQuick('اشرح Flexbox في CSS')">اشرح Flexbox</button><button type="button" (click)="askQuick('ما الفرق بين let و const في JavaScript؟')">let ولا const؟</button></div></div>}@for(turn of chatTurns;track $index){<div class="chat-bubble" [class.user-bubble]="turn.role==='user'">{{turn.content}}</div>}@if(chatBusy){<div class="chat-bubble assistant-bubble">براجع مكتبة الدروس... ⏳</div>}@if(chatSources.length>0){<div class="chat-sources"><span>مصادر الإجابة</span>@for(source of chatSources;track source.path){<a [routerLink]="source.path" (click)="chatOpen=false">{{source.course}} · {{source.title}} ↗</a>}</div>}</div>
+ <form class="chat-compose" (ngSubmit)="sendChat()"><input name="chatQuestion" [(ngModel)]="chatQuestion" placeholder="اكتب سؤالك البرمجي..." maxlength="1200" autocomplete="off"><button type="submit" [disabled]="chatBusy||!chatQuestion.trim()" aria-label="إرسال السؤال">➤</button></form><small class="chat-disclaimer">الإجابات مستندة إلى محتوى الدروس والمرجع داخل المنصة.</small>
+</section>}
