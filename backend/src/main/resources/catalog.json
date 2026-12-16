@@ -1,0 +1,1938 @@
+[
+  {
+    "slug": "html",
+    "name": "HTML",
+    "icon": "🌐",
+    "level": "مبتدئ",
+    "desc": "لغة ترميز صفحات الويب، أول خطوة لأي مطور ويب.",
+    "lessons": [
+      {
+        "title": "أول صفحة ويب",
+        "body": "كل صفحة HTML تبدأ بهيكل أساسي فيه head و body.",
+        "code": "<!DOCTYPE html>\n<html>\n  <body>\n    <h1>مرحبا</h1>\n  </body>\n</html>"
+      },
+      {
+        "title": "الروابط والصور",
+        "body": "نستخدم الوسم a للروابط و img للصور.",
+        "code": "<a href=\"https://example.com\">رابط</a>\n<img src=\"pic.jpg\" alt=\"صورة\">"
+      },
+      {
+        "title": "النماذج",
+        "body": "النماذج تجمع بيانات المستخدم.",
+        "code": "<form>\n  <input type=\"text\" placeholder=\"اسمك\">\n  <button>إرسال</button>\n</form>"
+      },
+      {
+        "title": "الوسوم الدلالية",
+        "body": "header و nav و main و footer تجعل الصفحة مفهومة لمحركات البحث وقارئات الشاشة.",
+        "code": "<header>...</header>\n<main>\n  <article>...</article>\n</main>\n<footer>...</footer>"
+      },
+      {
+        "title": "الجداول",
+        "body": "نعرض البيانات المنظمة باستخدام table و tr و td.",
+        "code": "<table>\n  <tr><th>الاسم</th><th>السن</th></tr>\n  <tr><td>علي</td><td>20</td></tr>\n</table>"
+      },
+      {
+        "title": "الفيديو والصوت",
+        "body": "تشغيل الوسائط مباشرة بدون إضافات.",
+        "code": "<video src=\"intro.mp4\" controls></video>\n<audio src=\"song.mp3\" controls></audio>"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما الوسم المستخدم لأكبر عنوان؟",
+        "options": [
+          "<h6>",
+          "<h1>",
+          "<head>",
+          "<title>"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما الوسم المستخدم للروابط؟",
+        "options": [
+          "<link>",
+          "<a>",
+          "<href>",
+          "<url>"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما الخاصية التي تحدد مصدر الصورة؟",
+        "options": [
+          "href",
+          "alt",
+          "src",
+          "link"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "أي وسم يمثل المحتوى الرئيسي؟",
+        "options": [
+          "<section>",
+          "<main>",
+          "<body>",
+          "<div>"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما وظيفة الخاصية alt؟",
+        "options": [
+          "تحديد الحجم",
+          "نص بديل للصورة",
+          "رابط",
+          "عنوان"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي وسم يصنع قائمة مرقمة؟",
+        "options": [
+          "<ul>",
+          "<ol>",
+          "<li>",
+          "<dl>"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي نوع input لإدخال البريد؟",
+        "options": [
+          "text",
+          "mail",
+          "email",
+          "address"
+        ],
+        "answer": 2
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 12,
+    "students": 18420,
+    "rating": 4.8,
+    "instructor": "م. أحمد سمير",
+    "topics": [
+      "هيكل الصفحة",
+      "الوسوم الدلالية",
+      "الجداول",
+      "النماذج",
+      "الوسائط",
+      "SEO"
+    ]
+  },
+  {
+    "slug": "css",
+    "name": "CSS",
+    "icon": "🎨",
+    "level": "مبتدئ",
+    "desc": "تنسيق وتجميل صفحات الويب بالألوان والتخطيطات.",
+    "lessons": [
+      {
+        "title": "المحددات",
+        "body": "نختار العناصر ثم نطبق عليها خصائص.",
+        "code": "h1 {\n  color: blue;\n  font-size: 32px;\n}"
+      },
+      {
+        "title": "Flexbox",
+        "body": "طريقة سهلة لترتيب العناصر في صف أو عمود.",
+        "code": ".box {\n  display: flex;\n  gap: 1rem;\n  justify-content: center;\n}"
+      },
+      {
+        "title": "Grid",
+        "body": "تخطيط ثنائي الأبعاد للصفحات.",
+        "code": ".grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}"
+      },
+      {
+        "title": "Box Model",
+        "body": "كل عنصر صندوق: محتوى ثم padding ثم border ثم margin.",
+        "code": ".card {\n  padding: 16px;\n  border: 1px solid #ccc;\n  margin: 8px;\n  box-sizing: border-box;\n}"
+      },
+      {
+        "title": "التصميم المتجاوب",
+        "body": "media queries تغيّر التصميم حسب حجم الشاشة.",
+        "code": "@media (max-width: 600px) {\n  .grid { grid-template-columns: 1fr; }\n}"
+      },
+      {
+        "title": "الحركات Animations",
+        "body": "نصنع حركات ناعمة باستخدام keyframes.",
+        "code": "@keyframes fade {\n  from { opacity: 0 }\n  to { opacity: 1 }\n}\n.box { animation: fade 1s; }"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما الخاصية التي تغير لون النص؟",
+        "options": [
+          "background",
+          "color",
+          "font",
+          "text"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "كيف نختار عنصر بالـ id؟",
+        "options": [
+          ".id",
+          "#id",
+          "*id",
+          "@id"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي قيمة تفعل Flexbox؟",
+        "options": [
+          "display: flex",
+          "flex: on",
+          "position: flex",
+          "float: flex"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي خاصية للمسافة الداخلية؟",
+        "options": [
+          "margin",
+          "padding",
+          "gap",
+          "border"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما الذي يجعل التصميم متجاوبًا؟",
+        "options": [
+          "@media",
+          "@import",
+          "@font",
+          "@keyframes"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي قيمة position تثبت العنصر عند التمرير؟",
+        "options": [
+          "relative",
+          "absolute",
+          "fixed",
+          "static"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "z-index يتحكم في؟",
+        "options": [
+          "الحجم",
+          "الترتيب فوق بعض",
+          "الشفافية",
+          "اللون"
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 16,
+    "students": 15230,
+    "rating": 4.7,
+    "instructor": "م. سارة محمود",
+    "topics": [
+      "المحددات",
+      "Box Model",
+      "Flexbox",
+      "Grid",
+      "Responsive",
+      "Animations"
+    ]
+  },
+  {
+    "slug": "javascript",
+    "name": "JavaScript",
+    "icon": "⚡",
+    "level": "متوسط",
+    "desc": "لغة البرمجة التي تجعل صفحات الويب تفاعلية.",
+    "lessons": [
+      {
+        "title": "المتغيرات",
+        "body": "نستخدم let و const لتعريف المتغيرات.",
+        "code": "const name = 'Ali';\nlet age = 20;\nconsole.log(name, age);"
+      },
+      {
+        "title": "الدوال",
+        "body": "الدالة كتلة كود قابلة لإعادة الاستخدام.",
+        "code": "function add(a, b) {\n  return a + b;\n}\nconst sq = x => x * x;"
+      },
+      {
+        "title": "المصفوفات",
+        "body": "تخزين عدة قيم ومعالجتها بـ map و filter.",
+        "code": "const nums = [1, 2, 3];\nconst doubled = nums.map(n => n * 2);"
+      },
+      {
+        "title": "التعامل مع DOM",
+        "body": "نغيّر عناصر الصفحة من خلال الكود.",
+        "code": "const btn = document.querySelector('#btn');\nbtn.textContent = 'اضغط هنا';"
+      },
+      {
+        "title": "الأحداث Events",
+        "body": "نستجيب لضغطات المستخدم.",
+        "code": "btn.addEventListener('click', () => {\n  alert('تم الضغط!');\n});"
+      },
+      {
+        "title": "Async / Await",
+        "body": "جلب بيانات من الإنترنت بشكل غير متزامن.",
+        "code": "async function load() {\n  const res = await fetch('/api/users');\n  const data = await res.json();\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي كلمة تعرف ثابتًا؟",
+        "options": [
+          "var",
+          "let",
+          "const",
+          "static"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ما ناتج typeof []؟",
+        "options": [
+          "array",
+          "object",
+          "list",
+          "undefined"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي دالة تطبع في الكونسول؟",
+        "options": [
+          "print()",
+          "console.log()",
+          "echo()",
+          "write()"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما ناتج 2 + '2'؟",
+        "options": [
+          "4",
+          "'22'",
+          "خطأ",
+          "NaN"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي عامل يقارن القيمة والنوع؟",
+        "options": [
+          "==",
+          "=",
+          "===",
+          "!="
+        ],
+        "answer": 2
+      },
+      {
+        "q": "await تستخدم داخل؟",
+        "options": [
+          "أي دالة",
+          "دالة async",
+          "حلقة for فقط",
+          "class"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي دالة تصفي عناصر المصفوفة؟",
+        "options": [
+          "map",
+          "filter",
+          "reduce",
+          "push"
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 28,
+    "students": 26780,
+    "rating": 4.9,
+    "instructor": "م. كريم عادل",
+    "topics": [
+      "المتغيرات",
+      "الدوال",
+      "DOM",
+      "الأحداث",
+      "Async/Await",
+      "ES6+"
+    ]
+  },
+  {
+    "slug": "java",
+    "name": "Java",
+    "icon": "☕",
+    "level": "متوسط",
+    "desc": "لغة كائنية قوية تستخدم في تطبيقات أندرويد والأنظمة الكبيرة.",
+    "lessons": [
+      {
+        "title": "Hello World",
+        "body": "كل برنامج Java يبدأ من الدالة main.",
+        "code": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}"
+      },
+      {
+        "title": "الكلاسات والكائنات",
+        "body": "الكلاس قالب والكائن نسخة منه.",
+        "code": "class Car {\n  String model;\n  void drive() { }\n}\nCar c = new Car();"
+      },
+      {
+        "title": "الوراثة",
+        "body": "كلاس يرث خصائص كلاس آخر باستخدام extends.",
+        "code": "class Animal { }\nclass Dog extends Animal { }"
+      },
+      {
+        "title": "الواجهات Interfaces",
+        "body": "عقد يحدد دوال يجب على الكلاس تنفيذها.",
+        "code": "interface Shape {\n  double area();\n}\nclass Circle implements Shape {\n  public double area() { return 3.14; }\n}"
+      },
+      {
+        "title": "Collections",
+        "body": "ArrayList و HashMap لتخزين البيانات.",
+        "code": "List<String> names = new ArrayList<>();\nnames.add(\"Ali\");\nMap<String,Integer> ages = new HashMap<>();"
+      },
+      {
+        "title": "الاستثناءات",
+        "body": "التعامل مع الأخطاء بـ try و catch.",
+        "code": "try {\n  int x = 10 / 0;\n} catch (ArithmeticException e) {\n  System.out.println(\"خطأ\");\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما الكلمة المستخدمة للوراثة؟",
+        "options": [
+          "implements",
+          "inherits",
+          "extends",
+          "super"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ما نقطة بداية البرنامج؟",
+        "options": [
+          "start()",
+          "main()",
+          "run()",
+          "init()"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي نوع يخزن نصًا؟",
+        "options": [
+          "int",
+          "char",
+          "String",
+          "boolean"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "الكلمة لتنفيذ interface؟",
+        "options": [
+          "extends",
+          "implements",
+          "uses",
+          "with"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي كلاس مصفوفة ديناميكية؟",
+        "options": [
+          "Array",
+          "ArrayList",
+          "HashMap",
+          "Set"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "مبدأ إخفاء البيانات يسمى؟",
+        "options": [
+          "Inheritance",
+          "Polymorphism",
+          "Encapsulation",
+          "Abstraction"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Java تعمل على؟",
+        "options": [
+          "JVM",
+          "CLR",
+          "V8",
+          "Zend"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "البرمجة الكائنية",
+    "hours": 35,
+    "students": 21450,
+    "rating": 4.8,
+    "instructor": "د. محمد فتحي",
+    "topics": [
+      "الأساسيات",
+      "OOP",
+      "الوراثة",
+      "Collections",
+      "Exceptions",
+      "Streams"
+    ]
+  },
+  {
+    "slug": "cpp",
+    "name": "C++",
+    "icon": "⚙️",
+    "level": "متقدم",
+    "desc": "لغة عالية الأداء للألعاب والأنظمة والبرمجة التنافسية.",
+    "lessons": [
+      {
+        "title": "أول برنامج",
+        "body": "نستخدم iostream للإدخال والإخراج.",
+        "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello\";\n  return 0;\n}"
+      },
+      {
+        "title": "المؤشرات",
+        "body": "المؤشر يخزن عنوان متغير في الذاكرة.",
+        "code": "int x = 5;\nint* p = &x;\nstd::cout << *p;"
+      },
+      {
+        "title": "STL",
+        "body": "مكتبة جاهزة للهياكل مثل vector و map.",
+        "code": "#include <vector>\nstd::vector<int> v = {1,2,3};\nv.push_back(4);"
+      },
+      {
+        "title": "الكلاسات",
+        "body": "C++ تدعم البرمجة الكائنية بالكامل.",
+        "code": "class Point {\npublic:\n  int x, y;\n  Point(int a, int b) : x(a), y(b) {}\n};"
+      },
+      {
+        "title": "إدارة الذاكرة",
+        "body": "new و delete لحجز وتحرير الذاكرة.",
+        "code": "int* arr = new int[10];\ndelete[] arr;"
+      },
+      {
+        "title": "Templates",
+        "body": "كتابة كود عام يعمل مع أي نوع.",
+        "code": "template <typename T>\nT maxOf(T a, T b) {\n  return a > b ? a : b;\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما الرمز الذي يعطي عنوان المتغير؟",
+        "options": [
+          "*",
+          "&",
+          "#",
+          "@"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي مكتبة للطباعة؟",
+        "options": [
+          "stdio",
+          "iostream",
+          "print",
+          "conio"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "vector تنتمي إلى؟",
+        "options": [
+          "STL",
+          "Boost",
+          "Qt",
+          "OpenGL"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي أمر يحرر الذاكرة؟",
+        "options": [
+          "free",
+          "delete",
+          "remove",
+          "clear"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Templates تستخدم في؟",
+        "options": [
+          "الكود العام",
+          "الرسم",
+          "الشبكات",
+          "الملفات"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما امتداد ملفات C++؟",
+        "options": [
+          ".c",
+          ".cpp",
+          ".cs",
+          ".java"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي هيكل يخزن مفتاح وقيمة؟",
+        "options": [
+          "vector",
+          "map",
+          "stack",
+          "queue"
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "برمجة الأنظمة",
+    "hours": 32,
+    "students": 12890,
+    "rating": 4.7,
+    "instructor": "م. يوسف إبراهيم",
+    "topics": [
+      "الأساسيات",
+      "المؤشرات",
+      "الذاكرة",
+      "OOP",
+      "STL",
+      "Templates"
+    ]
+  },
+  {
+    "slug": "csharp",
+    "name": "C#",
+    "icon": "🟣",
+    "level": "متوسط",
+    "desc": "لغة مايكروسوفت لتطبيقات .NET والألعاب بـ Unity.",
+    "lessons": [
+      {
+        "title": "Hello World",
+        "body": "برنامج بسيط بـ C#.",
+        "code": "Console.WriteLine(\"Hello\");"
+      },
+      {
+        "title": "الخصائص Properties",
+        "body": "طريقة أنيقة للوصول لبيانات الكلاس.",
+        "code": "class User {\n  public string Name { get; set; }\n}"
+      },
+      {
+        "title": "LINQ",
+        "body": "استعلامات قوية على المجموعات.",
+        "code": "var even = nums.Where(n => n % 2 == 0).ToList();"
+      },
+      {
+        "title": "Async في C#",
+        "body": "تشغيل عمليات طويلة بدون تجميد البرنامج.",
+        "code": "async Task<string> LoadAsync() {\n  var c = new HttpClient();\n  return await c.GetStringAsync(url);\n}"
+      },
+      {
+        "title": "Records",
+        "body": "نوع بيانات مختصر وغير قابل للتعديل.",
+        "code": "public record Person(string Name, int Age);"
+      },
+      {
+        "title": "ASP.NET API",
+        "body": "بناء API بسطور قليلة.",
+        "code": "var app = WebApplication.Create();\napp.MapGet(\"/\", () => \"Hello\");\napp.Run();"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي دالة تطبع سطرًا؟",
+        "options": [
+          "print()",
+          "Console.WriteLine()",
+          "echo",
+          "cout"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "C# تعمل على منصة؟",
+        "options": [
+          ".NET",
+          "JVM",
+          "Node",
+          "PHP"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "LINQ تستخدم في؟",
+        "options": [
+          "الرسم",
+          "الاستعلام عن البيانات",
+          "الشبكات",
+          "الصوت"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "إطار بناء مواقع في C#؟",
+        "options": [
+          "Django",
+          "ASP.NET",
+          "Spring",
+          "Laravel"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "محرك ألعاب يستخدم C#؟",
+        "options": [
+          "Unreal",
+          "Unity",
+          "Godot فقط",
+          "CryEngine"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "الكلمة لانتظار مهمة؟",
+        "options": [
+          "wait",
+          "await",
+          "sync",
+          "hold"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "var تعني؟",
+        "options": [
+          "نوع يستنتج تلقائيًا",
+          "متغير عام",
+          "ثابت",
+          "مصفوفة"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "البرمجة الكائنية",
+    "hours": 30,
+    "students": 11340,
+    "rating": 4.7,
+    "instructor": "م. عمر خالد",
+    "topics": [
+      ".NET",
+      "OOP",
+      "LINQ",
+      "Async",
+      "ASP.NET",
+      "Unity"
+    ]
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "icon": "🐍",
+    "level": "مبتدئ",
+    "desc": "لغة سهلة ومشهورة في الذكاء الاصطناعي وتحليل البيانات.",
+    "lessons": [
+      {
+        "title": "الطباعة والمتغيرات",
+        "body": "بايثون بسيطة جدًا وبدون أقواس كثيرة.",
+        "code": "name = \"Sara\"\nprint(\"Hello\", name)"
+      },
+      {
+        "title": "الشروط والحلقات",
+        "body": "المسافات البادئة تحدد الكتل.",
+        "code": "for i in range(3):\n    if i > 0:\n        print(i)"
+      },
+      {
+        "title": "الدوال",
+        "body": "نعرف الدالة بـ def.",
+        "code": "def greet(n):\n    return f'Hi {n}'"
+      },
+      {
+        "title": "القواميس",
+        "body": "تخزين البيانات كمفتاح وقيمة.",
+        "code": "user = {'name': 'Ali', 'age': 20}\nprint(user['name'])"
+      },
+      {
+        "title": "التعامل مع الملفات",
+        "body": "قراءة وكتابة الملفات بسهولة.",
+        "code": "with open('data.txt') as f:\n    print(f.read())"
+      },
+      {
+        "title": "Pandas",
+        "body": "تحليل البيانات في جداول.",
+        "code": "import pandas as pd\ndf = pd.read_csv('sales.csv')\nprint(df.describe())"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "كيف نعرف دالة؟",
+        "options": [
+          "function",
+          "def",
+          "fun",
+          "func"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما ناتج len('abc')؟",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "خطأ"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما الذي يحدد الكتل في بايثون؟",
+        "options": [
+          "الأقواس",
+          "المسافات البادئة",
+          "الفواصل",
+          "end"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي نوع غير قابل للتعديل؟",
+        "options": [
+          "list",
+          "dict",
+          "tuple",
+          "set"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "مكتبة لتحليل البيانات؟",
+        "options": [
+          "Pandas",
+          "Flask",
+          "Pygame",
+          "Tkinter"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما ناتج 7 // 2؟",
+        "options": [
+          "3.5",
+          "3",
+          "4",
+          "1"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "كيف نضيف عنصر لقائمة؟",
+        "options": [
+          "add()",
+          "push()",
+          "append()",
+          "insert_end()"
+        ],
+        "answer": 2
+      }
+    ],
+    "category": "علوم البيانات",
+    "hours": 24,
+    "students": 31200,
+    "rating": 4.9,
+    "instructor": "د. منى السيد",
+    "topics": [
+      "الأساسيات",
+      "القوائم والقواميس",
+      "الملفات",
+      "OOP",
+      "Pandas",
+      "الذكاء الاصطناعي"
+    ]
+  },
+  {
+    "slug": "sql",
+    "name": "SQL",
+    "icon": "🗄️",
+    "level": "مبتدئ",
+    "desc": "لغة التعامل مع قواعد البيانات واستخراج المعلومات.",
+    "lessons": [
+      {
+        "title": "SELECT",
+        "body": "لاستعلام البيانات من الجداول.",
+        "code": "SELECT name, age FROM users WHERE age > 18;"
+      },
+      {
+        "title": "INSERT و UPDATE",
+        "body": "لإضافة وتعديل البيانات.",
+        "code": "INSERT INTO users (name) VALUES ('Omar');\nUPDATE users SET age = 25 WHERE id = 1;"
+      },
+      {
+        "title": "JOIN",
+        "body": "ربط جدولين معًا.",
+        "code": "SELECT u.name, o.total\nFROM users u\nJOIN orders o ON o.user_id = u.id;"
+      },
+      {
+        "title": "GROUP BY",
+        "body": "تجميع النتائج وحساب الإجماليات.",
+        "code": "SELECT city, COUNT(*) AS total\nFROM users\nGROUP BY city\nHAVING COUNT(*) > 10;"
+      },
+      {
+        "title": "الاستعلامات الفرعية",
+        "body": "استعلام داخل استعلام.",
+        "code": "SELECT name FROM products\nWHERE price > (SELECT AVG(price) FROM products);"
+      },
+      {
+        "title": "الفهارس Indexes",
+        "body": "تسريع البحث في الجداول الكبيرة.",
+        "code": "CREATE INDEX idx_email ON users(email);"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي أمر يجلب البيانات؟",
+        "options": [
+          "GET",
+          "SELECT",
+          "FETCH",
+          "PULL"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي أمر يحذف صفوف؟",
+        "options": [
+          "REMOVE",
+          "DROP",
+          "DELETE",
+          "CLEAR"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "WHERE تستخدم في؟",
+        "options": [
+          "الترتيب",
+          "التصفية",
+          "التجميع",
+          "الربط"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي دالة تحسب المتوسط؟",
+        "options": [
+          "SUM",
+          "AVG",
+          "MEAN",
+          "COUNT"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "HAVING تستخدم مع؟",
+        "options": [
+          "WHERE",
+          "GROUP BY",
+          "ORDER BY",
+          "JOIN"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي أمر يرتب النتائج؟",
+        "options": [
+          "SORT",
+          "ORDER BY",
+          "ARRANGE",
+          "GROUP"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "المفتاح الأساسي يسمى؟",
+        "options": [
+          "FOREIGN KEY",
+          "PRIMARY KEY",
+          "INDEX",
+          "UNIQUE"
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "قواعد البيانات",
+    "hours": 18,
+    "students": 19870,
+    "rating": 4.8,
+    "instructor": "م. هبة رضا",
+    "topics": [
+      "SELECT",
+      "التصفية",
+      "JOIN",
+      "GROUP BY",
+      "Subqueries",
+      "Indexes"
+    ]
+  },
+  {
+    "slug": "plsql",
+    "name": "PL/SQL",
+    "icon": "🔶",
+    "level": "متقدم",
+    "desc": "امتداد Oracle لـ SQL لكتابة إجراءات ومنطق برمجي داخل قاعدة البيانات.",
+    "lessons": [
+      {
+        "title": "الكتلة الأساسية",
+        "body": "كل كود PL/SQL داخل BEGIN و END.",
+        "code": "BEGIN\n  DBMS_OUTPUT.PUT_LINE('Hello');\nEND;"
+      },
+      {
+        "title": "المتغيرات",
+        "body": "نعرفها في قسم DECLARE.",
+        "code": "DECLARE\n  v_count NUMBER := 0;\nBEGIN\n  v_count := v_count + 1;\nEND;"
+      },
+      {
+        "title": "الإجراءات Procedures",
+        "body": "كود محفوظ يمكن استدعاؤه.",
+        "code": "CREATE PROCEDURE greet IS\nBEGIN\n  DBMS_OUTPUT.PUT_LINE('Hi');\nEND;"
+      },
+      {
+        "title": "Cursors",
+        "body": "المرور على نتائج استعلام صفًا صفًا.",
+        "code": "FOR r IN (SELECT name FROM emp) LOOP\n  DBMS_OUTPUT.PUT_LINE(r.name);\nEND LOOP;"
+      },
+      {
+        "title": "Functions",
+        "body": "دالة ترجع قيمة.",
+        "code": "CREATE FUNCTION tax(p NUMBER) RETURN NUMBER IS\nBEGIN\n  RETURN p * 0.14;\nEND;"
+      },
+      {
+        "title": "Triggers",
+        "body": "كود يعمل تلقائيًا عند حدث في الجدول.",
+        "code": "CREATE TRIGGER trg_log\nAFTER INSERT ON orders\nFOR EACH ROW\nBEGIN\n  INSERT INTO logs VALUES (SYSDATE);\nEND;"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "PL/SQL تابعة لأي شركة؟",
+        "options": [
+          "Microsoft",
+          "Oracle",
+          "Google",
+          "IBM"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أين نعرف المتغيرات؟",
+        "options": [
+          "BEGIN",
+          "DECLARE",
+          "END",
+          "EXCEPTION"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي أمر يطبع؟",
+        "options": [
+          "PRINT",
+          "DBMS_OUTPUT.PUT_LINE",
+          "ECHO",
+          "OUT"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما الذي يعمل تلقائيًا عند الإدخال؟",
+        "options": [
+          "Procedure",
+          "Trigger",
+          "Cursor",
+          "View"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي قسم لمعالجة الأخطاء؟",
+        "options": [
+          "DECLARE",
+          "EXCEPTION",
+          "CATCH",
+          "ERROR"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "الدالة يجب أن؟",
+        "options": [
+          "ترجع قيمة",
+          "لا ترجع شيئًا",
+          "تحذف بيانات",
+          "تنشئ جدول"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "عامل الإسناد في PL/SQL؟",
+        "options": [
+          "=",
+          ":=",
+          "==",
+          "<-"
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "قواعد البيانات",
+    "hours": 22,
+    "students": 8640,
+    "rating": 4.6,
+    "instructor": "م. طارق حسن",
+    "topics": [
+      "الكتل",
+      "المتغيرات",
+      "Cursors",
+      "Procedures",
+      "Functions",
+      "Triggers"
+    ]
+  },
+  {
+    "slug": "php",
+    "name": "PHP",
+    "icon": "🐘",
+    "level": "متوسط",
+    "desc": "لغة خوادم الويب الشهيرة التي تشغل ووردبريس.",
+    "lessons": [
+      {
+        "title": "أساسيات",
+        "body": "المتغيرات تبدأ بعلامة $.",
+        "code": "<?php\n$name = \"Ali\";\necho \"Hello $name\";"
+      },
+      {
+        "title": "المصفوفات",
+        "body": "مصفوفات مرنة بمفاتيح.",
+        "code": "$user = [\"name\" => \"Ali\", \"age\" => 20];"
+      },
+      {
+        "title": "الدوال",
+        "body": "تعريف الدوال بـ function.",
+        "code": "function add($a, $b) { return $a + $b; }"
+      },
+      {
+        "title": "استقبال النماذج",
+        "body": "قراءة بيانات المستخدم من $_POST.",
+        "code": "$name = $_POST[\"name\"] ?? \"\";\necho htmlspecialchars($name);"
+      },
+      {
+        "title": "الجلسات Sessions",
+        "body": "حفظ بيانات المستخدم بين الصفحات.",
+        "code": "session_start();\n$_SESSION[\"user\"] = \"Ali\";"
+      },
+      {
+        "title": "الاتصال بقاعدة البيانات",
+        "body": "PDO طريقة آمنة للاتصال بـ MySQL.",
+        "code": "$db = new PDO(\"mysql:host=localhost;dbname=app\", \"root\", \"\");\n$rows = $db->query(\"SELECT * FROM users\");"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "بماذا تبدأ المتغيرات؟",
+        "options": [
+          "@",
+          "$",
+          "#",
+          "&"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي أمر يطبع؟",
+        "options": [
+          "echo",
+          "print_line",
+          "log",
+          "out"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "PHP تعمل غالبًا على؟",
+        "options": [
+          "المتصفح",
+          "الخادم",
+          "الهاتف",
+          "الطابعة"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أشهر إطار عمل PHP؟",
+        "options": [
+          "Laravel",
+          "Django",
+          "Rails",
+          "Express"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "لبدء جلسة نستخدم؟",
+        "options": [
+          "session()",
+          "session_start()",
+          "start()",
+          "open_session()"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "PDO تستخدم في؟",
+        "options": [
+          "قواعد البيانات",
+          "الصور",
+          "الملفات",
+          "البريد"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "علامة الربط بين النصوص؟",
+        "options": [
+          "+",
+          ".",
+          "&",
+          ","
+        ],
+        "answer": 1
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 20,
+    "students": 9870,
+    "rating": 4.6,
+    "instructor": "م. خالد ناصر",
+    "topics": [
+      "الأساسيات",
+      "النماذج",
+      "الجلسات",
+      "MySQL",
+      "OOP",
+      "Laravel"
+    ]
+  },
+  {
+    "slug": "typescript",
+    "name": "TypeScript",
+    "icon": "🔷",
+    "level": "متوسط",
+    "desc": "JavaScript مع أنواع ثابتة لبناء تطبيقات أكبر وأكثر موثوقية.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى TypeScript",
+        "body": "JavaScript مع أنواع ثابتة لبناء تطبيقات أكبر وأكثر موثوقية.",
+        "code": "type Learner = { name: string };\nconst student: Learner = { name: 'Nour' };"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في TypeScript وكيفية تخزين القيم.",
+        "code": "const courseCount: number = 18;\nconst platformName: string = 'علّمني أبرمج';"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "function greet(name: string): string {\n  return `أهلاً ${name}`;\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما فائدة TypeScript الأساسية؟",
+        "options": [
+          "تضيف أنواعًا ثابتة إلى JavaScript",
+          "تشغل قواعد البيانات",
+          "تصمم الصور",
+          "تستبدل HTML"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "كيف نكتب نوع نصي؟",
+        "options": [
+          "text",
+          "string",
+          "StringType",
+          "char[]"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "أي كلمة تعرّف واجهة؟",
+        "options": [
+          "shape",
+          "interface",
+          "structural",
+          "contract"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ما المقصود بـ <T> في Generic؟",
+        "options": [
+          "نوع عام يُحدد لاحقًا",
+          "تعليق",
+          "دالة ثابتة",
+          "قيمة منطقية"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي امتداد لملف TypeScript؟",
+        "options": [
+          ".ts",
+          ".jscript",
+          ".type",
+          ".tsxonly"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 20,
+    "students": 11510,
+    "rating": 4.7,
+    "instructor": "م. ياسمين عادل",
+    "topics": [
+      "الأنواع",
+      "الواجهات",
+      "Generics",
+      "React"
+    ]
+  },
+  {
+    "slug": "go",
+    "name": "Go",
+    "icon": "🐹",
+    "level": "متوسط",
+    "desc": "لغة سريعة وبسيطة لبناء الخدمات والشبكات والأنظمة السحابية.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Go",
+        "body": "لغة سريعة وبسيطة لبناء الخدمات والشبكات والأنظمة السحابية.",
+        "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n  fmt.Println(\"أهلاً بالعالم\")\n}"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Go وكيفية تخزين القيم.",
+        "code": "name := \"Nour\"\ncourseCount := 18\nfmt.Println(name, courseCount)"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "func add(a int, b int) int {\n  return a + b\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي شركة طورت Go؟",
+        "options": [
+          "Google",
+          "Oracle",
+          "Apple",
+          "Adobe"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما عامل الإسناد المختصر؟",
+        "options": [
+          "=:",
+          ":=",
+          "<-",
+          "=="
+        ],
+        "answer": 1
+      },
+      {
+        "q": "كيف تبدأ نقطة دخول البرنامج؟",
+        "options": [
+          "func main()",
+          "def main()",
+          "public static main",
+          "start()"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما استخدام goroutine؟",
+        "options": [
+          "تنفيذ متزامن خفيف",
+          "تعريف نوع",
+          "قراءة ملف فقط",
+          "تثبيت الحزم"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي كلمة تعرّف دالة؟",
+        "options": [
+          "func",
+          "function",
+          "fn",
+          "def"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطوير الأنظمة",
+    "hours": 18,
+    "students": 12241,
+    "rating": 4.7,
+    "instructor": "م. عمر فؤاد",
+    "topics": [
+      "الأساسيات",
+      "الحزم",
+      "التزامن",
+      "واجهات API"
+    ]
+  },
+  {
+    "slug": "rust",
+    "name": "Rust",
+    "icon": "🦀",
+    "level": "متقدم",
+    "desc": "برمجة أنظمة آمنة وعالية الأداء مع إدارة دقيقة للذاكرة.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Rust",
+        "body": "برمجة أنظمة آمنة وعالية الأداء مع إدارة دقيقة للذاكرة.",
+        "code": "fn main() {\n    println!(\"أهلاً بالعالم\");\n}"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Rust وكيفية تخزين القيم.",
+        "code": "let name = \"Nour\";\nlet mut score = 0;\nscore += 10;"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "fn add(a: i32, b: i32) -> i32 {\n    a + b\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما ميزة Rust المشهورة؟",
+        "options": [
+          "أمان الذاكرة",
+          "تصميم الواجهات فقط",
+          "قواعد البيانات فقط",
+          "الرسوم المتحركة"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي كلمة تعرّف قيمة قابلة للتغيير؟",
+        "options": [
+          "mut",
+          "var",
+          "change",
+          "dynamic"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما أداة بناء مشاريع Rust؟",
+        "options": [
+          "Cargo",
+          "Gradle",
+          "Maven",
+          "Gulp"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ماذا تعني Ownership؟",
+        "options": [
+          "قواعد ملكية وإدارة الذاكرة",
+          "وراثة الكلاسات",
+          "تثبيت المكتبات",
+          "تنسيق النص"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "كيف تبدأ تعريف دالة؟",
+        "options": [
+          "fn",
+          "func",
+          "def",
+          "fun"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطوير الأنظمة",
+    "hours": 26,
+    "students": 12972,
+    "rating": 4.7,
+    "instructor": "م. زياد مصطفى",
+    "topics": [
+      "Ownership",
+      "Borrowing",
+      "Enums",
+      "Cargo"
+    ]
+  },
+  {
+    "slug": "kotlin",
+    "name": "Kotlin",
+    "icon": "🟣",
+    "level": "متوسط",
+    "desc": "لغة حديثة لتطبيقات Android والبرمجة متعددة المنصات.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Kotlin",
+        "body": "لغة حديثة لتطبيقات Android والبرمجة متعددة المنصات.",
+        "code": "fun main() {\n    println(\"أهلاً بالعالم\")\n}"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Kotlin وكيفية تخزين القيم.",
+        "code": "val name = \"Nour\"\nvar score = 0\nscore += 10"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "fun add(a: Int, b: Int): Int {\n    return a + b\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أين تستخدم Kotlin كثيرًا؟",
+        "options": [
+          "تطبيقات Android",
+          "تنسيق CSS",
+          "قواعد Oracle",
+          "تحرير الصور"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي كلمة تعرّف قيمة غير قابلة لإعادة الإسناد؟",
+        "options": [
+          "val",
+          "var",
+          "let",
+          "const"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما فائدة Null Safety؟",
+        "options": [
+          "تقليل أخطاء القيم الفارغة",
+          "تسريع الإنترنت",
+          "إنشاء قواعد بيانات",
+          "تنسيق الملفات"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي كلمة تعرّف دالة؟",
+        "options": [
+          "fun",
+          "func",
+          "def",
+          "function"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما الذي توفره Coroutines؟",
+        "options": [
+          "برمجة غير متزامنة مبسطة",
+          "أنواع البيانات",
+          "واجهات رسومية فقط",
+          "اختبارات قواعد البيانات"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطبيقات الهاتف",
+    "hours": 22,
+    "students": 13703,
+    "rating": 4.7,
+    "instructor": "م. سلمى خالد",
+    "topics": [
+      "Null safety",
+      "Classes",
+      "Coroutines",
+      "Android"
+    ]
+  },
+  {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "🍎",
+    "level": "متوسط",
+    "desc": "ابدأ بناء تطبيقات iPhone وiPad بلغة Apple الحديثة.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Swift",
+        "body": "ابدأ بناء تطبيقات iPhone وiPad بلغة Apple الحديثة.",
+        "code": "import Foundation\nprint(\"أهلاً بالعالم\")"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Swift وكيفية تخزين القيم.",
+        "code": "let name = \"Nour\"\nvar score = 0\nscore += 10"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "func add(_ a: Int, _ b: Int) -> Int {\n    a + b\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "من طوّر Swift؟",
+        "options": [
+          "Apple",
+          "Google",
+          "Microsoft",
+          "Oracle"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما الكلمة لقيمة ثابتة؟",
+        "options": [
+          "let",
+          "var",
+          "const",
+          "staticlet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما استخدام SwiftUI؟",
+        "options": [
+          "بناء واجهات تطبيقات Apple",
+          "إدارة قواعد SQL",
+          "كتابة سكربتات Bash",
+          "تطوير ألعاب فقط"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما معنى Optional؟",
+        "options": [
+          "قيمة قد تكون فارغة",
+          "قيمة صحيحة دائمًا",
+          "دالة عامة",
+          "نوع مصفوفة"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "كيف نعرّف دالة؟",
+        "options": [
+          "func",
+          "fun",
+          "def",
+          "method"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطبيقات الهاتف",
+    "hours": 22,
+    "students": 14434,
+    "rating": 4.7,
+    "instructor": "م. ندى شريف",
+    "topics": [
+      "SwiftUI",
+      "Optionals",
+      "Structs",
+      "التطبيقات"
+    ]
+  },
+  {
+    "slug": "ruby",
+    "name": "Ruby",
+    "icon": "💎",
+    "level": "مبتدئ",
+    "desc": "لغة واضحة وممتعة لبناء تطبيقات الويب باستخدام Rails.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Ruby",
+        "body": "لغة واضحة وممتعة لبناء تطبيقات الويب باستخدام Rails.",
+        "code": "puts \"أهلاً بالعالم\""
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Ruby وكيفية تخزين القيم.",
+        "code": "name = \"Nour\"\ncourse_count = 18\nputs name"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "def add(a, b)\n  a + b\nend"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي إطار ويب شهير يستخدم Ruby؟",
+        "options": [
+          "Rails",
+          "Spring",
+          "Django",
+          "ASP.NET"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أي أمر يطبع نصًا؟",
+        "options": [
+          "puts",
+          "echo()",
+          "console.log",
+          "cout"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "بأي كلمة نبدأ تعريف دالة؟",
+        "options": [
+          "def",
+          "function",
+          "func",
+          "method"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "هل تحتاج Ruby إلى فاصلة منقوطة غالبًا؟",
+        "options": [
+          "لا",
+          "نعم في كل سطر",
+          "فقط مع المتغيرات",
+          "فقط في الكلاسات"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما طريقة شائعة لتكرار عناصر مصفوفة؟",
+        "options": [
+          "each",
+          "foreach!",
+          "iterateAll",
+          "looping"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطوير الويب",
+    "hours": 16,
+    "students": 15165,
+    "rating": 4.7,
+    "instructor": "م. يحيى عادل",
+    "topics": [
+      "الأساسيات",
+      "Collections",
+      "Blocks",
+      "Rails"
+    ]
+  },
+  {
+    "slug": "dart",
+    "name": "Dart",
+    "icon": "🎯",
+    "level": "مبتدئ",
+    "desc": "تعلم Dart وابنِ تطبيقات Android وiOS باستخدام Flutter.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Dart",
+        "body": "تعلم Dart وابنِ تطبيقات Android وiOS باستخدام Flutter.",
+        "code": "void main() {\n  print(\"أهلاً بالعالم\");\n}"
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Dart وكيفية تخزين القيم.",
+        "code": "final name = \"Nour\";\nvar score = 0;\nscore += 10;"
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "int add(int a, int b) {\n  return a + b;\n}"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "أي إطار يستخدم Dart للتطبيقات متعددة المنصات؟",
+        "options": [
+          "Flutter",
+          "Rails",
+          "Spring",
+          "Laravel"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما نوع الاستجابة الشائع لعملية غير متزامنة؟",
+        "options": [
+          "Future",
+          "PromiseOnly",
+          "Tasklet",
+          "AsyncValue"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما الكلمة التي تعرّف ثابتًا يُحدد وقت التشغيل؟",
+        "options": [
+          "final",
+          "var",
+          "mutable",
+          "lateconst"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "أين تبدأ نقطة التشغيل المعتادة؟",
+        "options": [
+          "main()",
+          "start()",
+          "runAppOnly()",
+          "init()"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما نوع التعليق لسطر واحد؟",
+        "options": [
+          "//",
+          "<!--",
+          "##",
+          "**"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "تطبيقات الهاتف",
+    "hours": 18,
+    "students": 15896,
+    "rating": 4.7,
+    "instructor": "م. رنا أشرف",
+    "topics": [
+      "المتغيرات",
+      "الكلاسات",
+      "Async",
+      "Flutter"
+    ]
+  },
+  {
+    "slug": "bash",
+    "name": "Bash",
+    "icon": "⌨️",
+    "level": "مبتدئ",
+    "desc": "أتمتة المهام وإدارة الملفات والخوادم عبر سطر الأوامر.",
+    "lessons": [
+      {
+        "title": "مقدمة إلى Bash",
+        "body": "أتمتة المهام وإدارة الملفات والخوادم عبر سطر الأوامر.",
+        "code": "#!/usr/bin/env bash\necho \"أهلاً بالعالم\""
+      },
+      {
+        "title": "المتغيرات وأنواع البيانات",
+        "body": "تعرف على أنواع البيانات الأساسية في Bash وكيفية تخزين القيم.",
+        "code": "name=\"Nour\"\ncourse_count=18\necho \"$name\""
+      },
+      {
+        "title": "الدوال والمشروعات",
+        "body": "اجمع ما تعلمته في دوال قابلة لإعادة الاستخدام ومشروع عملي صغير.",
+        "code": "greet() {\n  echo \"أهلاً $1\"\n}\ngreet \"Nour\""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "ما الاستخدام الشائع لـ Bash؟",
+        "options": [
+          "أتمتة مهام سطر الأوامر",
+          "تصميم صفحات CSS",
+          "تطبيقات iOS",
+          "تحليل قواعد البيانات فقط"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما الأمر لطباعة نص؟",
+        "options": [
+          "echo",
+          "puts",
+          "printline",
+          "cout"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "كيف نصل لقيمة متغير اسمه name؟",
+        "options": [
+          "$name",
+          "{name}",
+          "@name",
+          "%name"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما أول سطر لتحديد مفسر Bash؟",
+        "options": [
+          "#!/usr/bin/env bash",
+          "<bash>",
+          "using bash;",
+          "BEGIN BASH"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ما صيغة الشرط في Bash؟",
+        "options": [
+          "if ... then ... fi",
+          "if (...) {}",
+          "when ... end",
+          "condition()"
+        ],
+        "answer": 0
+      }
+    ],
+    "category": "الأدوات والأنظمة",
+    "hours": 10,
+    "students": 16627,
+    "rating": 4.7,
+    "instructor": "م. شادي نبيل",
+    "topics": [
+      "الأوامر",
+      "المتغيرات",
+      "الحلقات",
+      "Scripts"
+    ]
+  }
+]
